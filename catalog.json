@@ -1,0 +1,460 @@
+{
+  "generated_at": "2026-12-02T09:02:00+00:00",
+  "source": "MAGAZYN_KATALOG",
+  "counts": {
+    "all": 45,
+    "available": 15,
+    "planned": 30
+  },
+  "items": [
+    {
+      "set_number": "10220",
+      "name": "Volkswagen T1 Camper Van",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/10220.jpg",
+      "parts_count": 1334
+    },
+    {
+      "set_number": "10265",
+      "name": "Ford Mustang",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/10265.jpg",
+      "parts_count": 1471
+    },
+    {
+      "set_number": "10274",
+      "name": "ECTO-1 Pogromców duchów",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/10274.jpg",
+      "parts_count": 2352
+    },
+    {
+      "set_number": "10295",
+      "name": "Porshe 911",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/10295.jpg",
+      "parts_count": 1458
+    },
+    {
+      "set_number": "10298",
+      "name": "Vespa",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Kontrola",
+      "availability": "available",
+      "image": "images/10298.jpg",
+      "parts_count": 1106
+    },
+    {
+      "set_number": "10300",
+      "name": "Delorian",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Kontrola",
+      "availability": "available",
+      "image": "images/10300.jpg",
+      "parts_count": 1872
+    },
+    {
+      "set_number": "10313",
+      "name": "Bukiet z polnych kwiatów",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/10313.jpg",
+      "parts_count": 939
+    },
+    {
+      "set_number": "10317",
+      "name": "Land Rover Classic Defender 90",
+      "level": "Ekspert",
+      "level_class": "ekspert",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/10317.jpg",
+      "parts_count": 2336
+    },
+    {
+      "set_number": "10318",
+      "name": "Concorde",
+      "level": "Ekspert",
+      "level_class": "ekspert",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/10318.jpg",
+      "parts_count": 2083
+    },
+    {
+      "set_number": "10328",
+      "name": "Bukiet róż",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/10328.jpg",
+      "parts_count": 822
+    },
+    {
+      "set_number": "10334",
+      "name": "Radio w stylu retro",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/10334.jpg",
+      "parts_count": 906
+    },
+    {
+      "set_number": "10337",
+      "name": "Lamborghini Countach 5000",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/10337.jpg",
+      "parts_count": 1506
+    },
+    {
+      "set_number": "10357",
+      "name": "Shelby Cobra",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/10357.jpg",
+      "parts_count": 1241
+    },
+    {
+      "set_number": "10360",
+      "name": "Nosiciel wahadłowców",
+      "level": "Ekspert",
+      "level_class": "ekspert",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/10360.jpg",
+      "parts_count": 2417
+    },
+    {
+      "set_number": "10788",
+      "name": "Koci domek Gabi",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/10788.jpg",
+      "parts_count": 498
+    },
+    {
+      "set_number": "11376",
+      "name": "Ford Model T",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/11376.jpg",
+      "parts_count": 1060
+    },
+    {
+      "set_number": "11378",
+      "name": "Samolot pasażerski Douglas DC-3",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/11378.jpg",
+      "parts_count": 1903
+    },
+    {
+      "set_number": "11381",
+      "name": "Jaguar e-type",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/11381.jpg",
+      "parts_count": 1673
+    },
+    {
+      "set_number": "11501",
+      "name": "Bukiet Tulipanów",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/11501.jpg",
+      "parts_count": 576
+    },
+    {
+      "set_number": "21060",
+      "name": "Zamek Himeji",
+      "level": "Ekspert",
+      "level_class": "ekspert",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/21060.jpg",
+      "parts_count": 2125
+    },
+    {
+      "set_number": "21063",
+      "name": "Zamek Neuschwanstein",
+      "level": "Ekspert",
+      "level_class": "ekspert",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/21063.jpg",
+      "parts_count": 3455
+    },
+    {
+      "set_number": "21371",
+      "name": "Wallance i gromit",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/21371.jpg",
+      "parts_count": 1038
+    },
+    {
+      "set_number": "31142",
+      "name": "Kosmiczna kolejka górska",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/31142.jpg",
+      "parts_count": 1165
+    },
+    {
+      "set_number": "31388",
+      "name": "Rodzina koali",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/31388.jpg",
+      "parts_count": 1536
+    },
+    {
+      "set_number": "31389",
+      "name": "Kultowy diabelski młyn",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/31389.jpg",
+      "parts_count": 916
+    },
+    {
+      "set_number": "41748",
+      "name": "Dom kultury",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/41748.jpg",
+      "parts_count": 1513
+    },
+    {
+      "set_number": "42154",
+      "name": "Ford GT",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/42154.jpg",
+      "parts_count": 1466
+    },
+    {
+      "set_number": "42158",
+      "name": "NASA Mars Perseverance Rover",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/42158.jpg",
+      "parts_count": 1132
+    },
+    {
+      "set_number": "42177",
+      "name": "Mercedes G 500",
+      "level": "Ekspert",
+      "level_class": "ekspert",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/42177.jpg",
+      "parts_count": 2891
+    },
+    {
+      "set_number": "42652",
+      "name": "Spotkanie w domku na drzewie",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/42652.jpg"
+    },
+    {
+      "set_number": "42687",
+      "name": "Dom Liann",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/42687.jpg",
+      "parts_count": 946
+    },
+    {
+      "set_number": "42688",
+      "name": "Stadnina",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/42688.jpg",
+      "parts_count": 735
+    },
+    {
+      "set_number": "42704",
+      "name": "Grand Hotel",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/42704.jpg",
+      "parts_count": 1406
+    },
+    {
+      "set_number": "43279",
+      "name": "Walle",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/43279.jpg",
+      "parts_count": 811
+    },
+    {
+      "set_number": "43300",
+      "name": "Kubuś puchatek",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/43300.jpg",
+      "parts_count": 1399
+    },
+    {
+      "set_number": "60316",
+      "name": "komisariat",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/60316.jpg",
+      "parts_count": 668
+    },
+    {
+      "set_number": "60367",
+      "name": "Samolot",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/60367.jpg",
+      "parts_count": 913
+    },
+    {
+      "set_number": "60419",
+      "name": "Więzienna wyspa",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/60419.jpg",
+      "parts_count": 980
+    },
+    {
+      "set_number": "60502",
+      "name": "Lotnisko",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/60502.jpg",
+      "parts_count": 887
+    },
+    {
+      "set_number": "72046",
+      "name": "Gameboy",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/72046.jpg",
+      "parts_count": 421
+    },
+    {
+      "set_number": "72051",
+      "name": "Donkey Kong",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/72051.jpg",
+      "parts_count": 1371
+    },
+    {
+      "set_number": "72423",
+      "name": "shrek i osioł",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/72423.jpg",
+      "parts_count": 1403
+    },
+    {
+      "set_number": "75375",
+      "name": "Sokół",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Dostępny",
+      "availability": "available",
+      "image": "images/75375.jpg",
+      "parts_count": 921
+    },
+    {
+      "set_number": "75379",
+      "name": "R2-D2",
+      "level": "Odkrywca",
+      "level_class": "odkrywca",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/75379.jpg",
+      "parts_count": 1050
+    },
+    {
+      "set_number": "75454",
+      "name": "Star Wars AT-AT",
+      "level": "Konstruktor",
+      "level_class": "konstruktor",
+      "status": "Rozważany",
+      "availability": "planned",
+      "image": "images/75454.jpg",
+      "parts_count": 1453
+    }
+  ]
+}
